@@ -1,4 +1,10 @@
 Welcome to the tmd wiki!
+
+### 💡 What `tmd` Is (and Isn't)
+* ✅ **What it DOES:** Cleans and compresses raw documents by stripping ads, headers, footers, pagination, and identical paragraphs. You get the full, unadulterated content at a fraction of the token cost.
+* ❌ **What it DOES NOT do:** It is **not** an AI text summarizer. It does not rewrite or alter your content. It is a blazing-fast, deterministic pre-processor designed to run *before* you pass text into an LLM.
+---
+
 <img width="1207" height="2527" alt="image" src="https://github.com/user-attachments/assets/05494b7c-5728-4a69-a6ed-f364b126912b" />
 # Installation & Build
 
